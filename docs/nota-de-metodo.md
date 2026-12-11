@@ -56,7 +56,7 @@ Daí decorre o lugar da skill na orientação. Ela padroniza o procedimento, e n
 
 ## Tempo e custo
 
-A construção da skill consumiu nove horas de trabalho: das 16h às 19h e das 21h às 24h de 10 de dezembro de 2026, e da 0h às 3h de 11 de dezembro. No Claude, o processo gastou cerca de 91 milhões de tokens (41,9 mil de entrada, 531,1 mil de saída, 2,7 milhões de gravação de cache e 87,8 milhões de leitura de cache), e mais da metade disso foi para a publicação do site. Em preços de API, o total equivaleria a algo entre 70 e 80 dólares. É uma estimativa, não uma fatura, e não inclui os testes feitos no GPT e no Gemini.
+A construção da skill consumiu onze horas de trabalho: das 16h às 19h e das 21h às 24h de 10 de dezembro de 2026, e da 0h às 3h e das 11h às 13h de 11 de dezembro. No Claude, o processo gastou cerca de 134 milhões de tokens (52,9 mil de entrada, 789,3 mil de saída, 3,8 milhões de gravação de cache e 129,3 milhões de leitura de cache), e mais da metade disso foi para a publicação do site. Em preços de API, o total equivaleria a algo entre 100 e 115 dólares. É uma estimativa, não uma fatura, e não inclui os testes feitos no GPT e no Gemini.
 
 ## Conclusão
 
