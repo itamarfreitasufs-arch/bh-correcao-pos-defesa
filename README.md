@@ -52,6 +52,8 @@ Em todos os modelos, a skill não perdeu para o pedido simples, e o ganho veio s
 
 Detalhes em [`testes/RESULTADOS.md`](testes/RESULTADOS.md). As respostas dos modelos, o manuscrito e a transcrição não são publicados, para proteger a candidata e a banca.
 
+O percurso de construção, os testes, o tempo e o custo estão narrados na nota de método [`docs/nota-de-metodo.md`](docs/nota-de-metodo.md), também publicada em https://iaeduca.online/correcao/metodo.html.
+
 ## Como citar
 
 FREITAS, Itamar. *BH.Correção pós-defesa*: skill para examinar pareceres de banca e orientar a correção de teses, dissertações e monografias. Versão 0.1. Universidade Federal de Sergipe, 11 dez. 2026. Licença CC BY 4.0. Disponível em: https://github.com/itamarfreitasufs-arch/bh-correcao-pos-defesa.
