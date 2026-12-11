@@ -1,6 +1,6 @@
 # BH.Correção pós-defesa
 
-Skill para modelos de linguagem que examina os pareceres e a arguição de uma banca de qualificação ou defesa e orienta a correção da tese ou do projeto a partir deles.
+Skill para modelos de linguagem que examina os pareceres e a arguição de uma banca de qualificação ou defesa e orienta a correção da tese, dissertação, monografia ou projeto a partir deles.
 
 **Autoria:** Itamar Freitas (Universidade Federal de Sergipe, ORCID [0000-0002-0605-7214](https://orcid.org/0000-0002-0605-7214)). Criada em dezembro de 2026; esta versão é de 11/12/2026.
 **Licença:** [CC BY 4.0](LICENSE). Pode usar, copiar e adaptar, inclusive para outros fins, desde que cite o autor, indique a licença e diga o que foi alterado.
@@ -54,7 +54,7 @@ Detalhes em [`testes/RESULTADOS.md`](testes/RESULTADOS.md). As respostas dos mod
 
 ## Como citar
 
-FREITAS, Itamar. *BH.Correção pós-defesa*: skill para examinar pareceres de banca e orientar a correção de teses. Versão 0.1. Universidade Federal de Sergipe, 11 dez. 2026. Licença CC BY 4.0. Disponível em: https://github.com/itamarfreitasufs-arch/bh-correcao-pos-defesa.
+FREITAS, Itamar. *BH.Correção pós-defesa*: skill para examinar pareceres de banca e orientar a correção de teses, dissertações e monografias. Versão 0.1. Universidade Federal de Sergipe, 11 dez. 2026. Licença CC BY 4.0. Disponível em: https://github.com/itamarfreitasufs-arch/bh-correcao-pos-defesa.
 
 Quando o DOI do Zenodo for gerado, ele entra aqui e passa a ser a forma preferida de citar.
 
