@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Se usar ou adaptar esta skill, cite-a como abaixo."
+title: "BH.Correção pós-defesa: skill para examinar pareceres de banca e orientar a correção de teses"
+type: software
+authors:
+  - family-names: "Freitas"
+    given-names: "Itamar"
+    affiliation: "Universidade Federal de Sergipe"
+    orcid: "https://orcid.org/0000-0002-0605-7214"
+version: "0.1"
+date-released: 2026-12-11
+license: CC-BY-4.0
+repository-code: "https://github.com/itamarfreitasufs-arch/bh-correcao-pos-defesa"
+keywords:
+  - banca de doutorado
+  - pareceres
+  - correção de tese
+  - pós-graduação
+  - modelos de linguagem
+  - skill
