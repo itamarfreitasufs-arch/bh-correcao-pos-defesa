@@ -9,7 +9,7 @@ description: Use quando pedirem para examinar pareceres ou arguição de banca (
 
 Numa banca de doutorado, o orientando gasta cerca de dezesseis horas (dois dias, contando o cansaço) para ler os pareceres dos membros, tipificar as críticas, hierarquizá-las das mais graves às mais leves, conferir cada uma no PDF da tese examinada e anotar o que vai acatar. Esta skill faz esse trabalho em cerca de vinte minutos, transcrição incluída. A correção do texto, que leva semanas, continua com o orientando.
 
-A saída precisa ser curta e conferível: cada decisão traz quem disse, onde, a passagem do manuscrito e um termo para buscar no PDF, de modo que o orientando e o orientador verifiquem sem reler tudo.
+A saída tem a forma de um relatório formal e precisa ser conferível: cada decisão traz quem disse, onde, a passagem do manuscrito e um termo para buscar no PDF, de modo que o orientando e o orientador verifiquem sem reler tudo.
 
 ## O que pedir antes de começar
 
@@ -29,14 +29,14 @@ Sem o manuscrito submetido, as decisões ficam suspensas. Áudio sem transcriç�
 
 Classifique cada crítica pelo que ela atinge, do mais grave ao mais leve:
 
-1. **Epistemológica.** Coerência e contradição internas; correspondência entre pergunta, objetivo, hipótese e resultados; existência e formulação do problema de pesquisa; tese e contribuição; hipótese que vai além da evidência.
-2. **Teórica.** Uso coerente do quadro teórico e dos conceitos centrais.
-3. **Métodos e fontes.** Adequação do método à pergunta, suficiência e rastreabilidade das fontes, neutralidade dos instrumentos, recorte e exequibilidade.
+1. **Epistemológica: problema e argumento.** Existência e formulação do problema de pesquisa; correspondência entre pergunta, objetivos, hipótese e resultados; tese e contribuição; coerência e contradições internas; conclusão que vai além da evidência.
+2. **Epistemológica: teoria e conceitos.** Uso coerente do quadro teórico e dos conceitos centrais.
+3. **Metodológica: método e fontes.** Adequação do método à pergunta, suficiência e rastreabilidade das fontes, neutralidade dos instrumentos, recorte e exequibilidade.
 4. **Valorativa e ideológica.** Posicionamento, tom militante ou tecnocrático, horizonte político.
 5. **Exposição.** Organização, quadros, figuras, resultados esperados, cronograma.
 6. **Estilo e revisão.** Português, normas, citações.
 
-Uma crítica valorativa ou ideológica sobe ao nível 1 quando mostra que o posicionamento antecipa como fato o que a tese ainda vai testar. Fora disso, é escolha do autor e vai para decisão do orientador.
+Quando uma falha teórica ou metodológica deixa a tese sem sustentação, a crítica atinge o argumento e vai para o nível 1, com a razão. Uma crítica valorativa ou ideológica sobe ao nível 1 quando mostra que o posicionamento antecipa como fato o que a tese ainda vai testar. Fora disso, é escolha do autor e vai para decisão do orientador.
 
 ## Caminhos para a ausência de barema e a assistematicidade da banca
 
@@ -61,11 +61,12 @@ Não há critério comum entre os membros. Cada um fala movido por motivos diver
 
 ## Saída
 
-Em linguagem direta, nesta ordem:
+Em linguagem direta e formal, nesta ordem:
 
-1. **Síntese em até cinco linhas**: quantas intervenções, quantas acatadas, rejeitadas e suspensas, e a correção de maior consequência.
-2. **Quadro hierarquizado**, do nível 1 ao 6, uma linha por intervenção: quem e onde; excerto ou paráfrase fiel; passagem do manuscrito e termo de busca; destino; razão em uma frase.
-3. **Plano de correção**, separando correções de redação (o texto diz mal o que a tese faz) de correções de rumo (mudam objeto, recorte, método ou objetivos), na ordem em que uma condiciona a outra.
-4. **Para decisão do orientador**: correções de rumo, decisões suspensas, críticas valorativas que dependem de escolha do autor e críticas rejeitadas que vieram de mais de um membro.
+1. **Introdução**, em prosa: membros da banca e seus papéis, trabalho examinado, autor, programa e data, fontes usadas (manuscrito submetido, pareceres, transcrição) e número de intervenções; as regras documental e de atribuição; e os três movimentos com seus fundamentos (hierarquia de gravidade; modalidade, segundo von Wright, Rescher e Palmer; macro e microestrutura, segundo van Dijk e Faigley e Witte).
+2. **Descrição analítica**: quadro hierarquizado, do nível 1 ao 6, uma linha por intervenção: quem e onde; excerto ou paráfrase fiel; passagem do manuscrito e termo de busca; destino; razão em uma frase.
+3. **Classificação pela modalidade**, em texto contínuo, sem quadro e subordinada à descrição analítica: uma avaliação qualitativa dos pareceres para o orientador. Releia as mesmas intervenções pela modalidade (epistêmica, deôntica, bulomaica, condicional, pergunta) e pelo registro (literal, irônico, metafórico, hiperbólico, afetivo) para mostrar o que cada membro espera do trabalho, o feitio e o estado de espírito com que falou e onde a banca converge. Não acrescente decisões nem repita destinos.
+4. **Plano de correção**, em duas partes. **Macroestruturais**: alteram a estrutura global de sentido do trabalho (problema, objetivo, hipótese, conceito central, corpus, conclusão); se depois da correção o resumo do trabalho tiver de ser reescrito, ela é macroestrutural. **Microestruturais**: alteram passagens sem mudar essa estrutura, com as mudanças de superfície (ortografia, normas) por último. Cada item traz o termo de busca, o item de que depende e três marcas: destino; força do pedido (deliberado pela banca, afirmado, ordenado, desejado, condicionado, pergunta); quem decide (segue o autor, ou decidem orientador e autor). Termine com a ordem de trabalho: o que pode começar já, o que espera decisão e o que vem por último.
+5. **Conclusão**, em prosa curta: o balanço da banca, a decisão macroestrutural de que o resto depende e um parágrafo final que comece por "Cabe à orientação e ao autor decidir", com as correções macroestruturais que mudam objeto, recorte, corpus ou objetivos, as decisões suspensas, as críticas valorativas que dependem de escolha do autor e as críticas rejeitadas que vieram de mais de um membro.
 
-Não recomende sozinho uma correção de rumo como definitiva: apresente a razão e deixe a decisão ao orientador e ao autor.
+Não recomende sozinho como definitiva uma correção macroestrutural que mude objeto, recorte, corpus ou objetivos: apresente a razão e deixe a decisão ao orientador e ao autor.

@@ -16,7 +16,7 @@ Ela se apoia em quatro regras:
 3. **Não melhorar o parecerista.** A crítica é registrada como foi feita, com o excerto literal.
 4. **Gravidade pelo efeito no argumento**, não pela ênfase nem pela posição de quem fala.
 
-As críticas são classificadas em seis níveis (epistemológico, teórico, métodos e fontes, valorativo e ideológico, exposição, estilo e revisão), e a skill traz caminhos para lidar com a falta de critério comum entre os membros da banca: examinadores detalhistas e sintéticos, perguntas em vez de afirmações, desejos e condições que não são obrigação, ironia e metáfora.
+As críticas são classificadas em seis níveis (epistemológico: problema e argumento; epistemológico: teoria e conceitos; metodológico: método e fontes; valorativo e ideológico; exposição; estilo e revisão), e a skill traz caminhos para lidar com a falta de critério comum entre os membros da banca: examinadores detalhistas e sintéticos, perguntas em vez de afirmações, desejos e condições que não são obrigação, ironia e metáfora.
 
 A saída é um quadro hierarquizado em que cada decisão (acatar, acatar em parte, rejeitar, suspender) traz quem disse, onde, a passagem do manuscrito e um termo para buscar no PDF, seguido de um plano de correção e da lista do que cabe ao orientador decidir.
 
