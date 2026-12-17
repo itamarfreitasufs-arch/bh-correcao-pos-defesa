@@ -1,0 +1,22 @@
+name: Publicar BH.Correção pós-defesa 0.2
+on:
+  push:
+    branches: [publicar-v0.2-2026-12-17]
+permissions:
+  contents: write
+jobs:
+  release:
+    if: github.repository == 'itamarfreitasufs-arch/bh-correcao-pos-defesa' && github.event.created
+    runs-on: ubuntu-latest
+    steps:
+      - name: Publicar apenas o commit aprovado
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          repo='itamarfreitasufs-arch/bh-correcao-pos-defesa'
+          target='50dc075007ad62ecb76a055d8727a6f61ed06501'
+          tag=v0.2-2026-12-17
+          test "$(gh api repos/$repo/commits/main --jq .sha)" = "$target"
+          if gh release view "$tag" -R "$repo"; then exit 0; fi
+          gh release create "$tag" -R "$repo" --target "$target" --title 'BH.Correção pós-defesa v0.2' --notes 'Versão 0.2 da skill de Itamar Freitas (Universidade Federal de Sergipe). Revê a hierarquia das críticas, organiza o relatório formal em cinco partes e inclui a nota de método e o histórico de versões. Os resultados comparativos publicados referem-se à versão 0.1. Licença CC BY 4.0.'
