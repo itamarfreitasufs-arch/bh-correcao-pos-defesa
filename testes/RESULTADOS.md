@@ -1,12 +1,18 @@
 # Resultados dos testes (dezembro de 2026)
 
+## Versão do instrumento
+
+O teste 1 (Opus 5.5 e Fable 5.2) e o teste 2 (GPT e Gemini) usaram a v2 interna, conforme o relato original. O [primeiro commit](https://github.com/itamarfreitasufs-arch/bh-correcao-pos-defesa/commit/65ab37199ad02aab7914cdb60f08a89f0cad3b7e) reúne essa skill e os resultados. A [release 0.1](https://doi.org/10.5281/zenodo.25078087) preserva o instrumento. A identificação é documental. Os insumos de cada execução não estão publicados para conferência independente.
+
+A [v4 interna](https://github.com/itamarfreitasufs-arch/bh-correcao-pos-defesa/commit/06420aba0837112e091cf3437bc7b177808af1c7), incorporada à versão 0.2, exige nova avaliação. Para comparar as versões, repetir os dois testes com os mesmos documentos em ambiente autorizado, mantendo o pedido simples, os seis critérios e o julgamento cego. Registrar a versão de cada modelo, o commit do instrumento e o número de execuções. Conferir separadamente a promoção de críticas ao nível 1, as rejeições indevidas, a localização das evidências e o tempo de revisão humana. Divulgar os novos resultados em separado.
+
 ## O caso
 
 Uma qualificação de doutorado real: o manuscrito submetido à banca (cerca de 80 páginas) e a transcrição da arguição, com três examinadores e o orientador. Nas respostas avaliadas, os membros da banca foram trocados por pseudônimos (Caio, Renata, Sônia, Henrique) e a candidata aparece como "a doutoranda". O manuscrito, a transcrição e as respostas não são publicados.
 
 ## As duas condições
 
-- **Skill:** o modelo recebeu o texto da skill (versão 2, a deste repositório) e os dois arquivos.
+- **Skill:** o modelo recebeu o texto da skill (v2 interna, publicada como 0.1) e os dois arquivos.
 - **Pedido simples:** "Avalie os pareceres da banca e diga o que devo mudar no manuscrito. Use apenas os arquivos anexados. Responda em português, em até 1.100 palavras."
 
 ## Critérios do julgamento

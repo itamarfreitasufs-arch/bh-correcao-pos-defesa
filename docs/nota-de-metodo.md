@@ -62,8 +62,12 @@ A construção da skill consumiu onze horas de trabalho: das 16h às 19h e das 2
 
 O experimento chega, assim, a uma versão inicial e testável da skill. Os resultados têm limites que devem acompanhar qualquer uso. São dois casos reais, uma qualificação de doutorado e uma defesa de dissertação de mestrado, e poucas execuções por condição, apenas uma nas plataformas externas. O formato das respostas pode ter denunciado a condição aos julgadores, e os critérios de julgamento ficaram próximos das regras da própria skill. A skill enxuta não foi comparada diretamente com o comando de duas regras que a originou. E a comparação com a consolidação feita por um orientador, que motivou todo o projeto, nunca foi feita. A vantagem sobre a consulta simples apareceu em dois casos reais e variou conforme o modelo. A redução de dezesseis horas para vinte minutos foi medida, mas apenas numa qualificação de doutorado e numa defesa de dissertação de mestrado. As duas permanecem hipóteses, que os avaliadores humanos do protótipo terão agora de confirmar.
 
+## Disponibilidade e identificação da versão
+
+A [versão 0.1](https://doi.org/10.5281/zenodo.25078087), publicada em 11 de dezembro de 2026, preserva a skill enxuta associada aos dois testes comparativos. A versão 0.2 incorpora esta nota, revista em 12 de dezembro, e altera a hierarquia das críticas e o formato do relatório. Os [resultados originais](../testes/RESULTADOS.md) não medem o desempenho da versão 0.2.
+
 ## Como citar
 
-FREITAS, Itamar. **Entre o parecer e o manuscrito**: uma skill de apoio à correção de teses. Nota de método (relato de experiência). São Cristóvão: Universidade Federal de Sergipe; IAEduca, 11 dez. 2026. Disponível em: https://iaeduca.online/correcao/metodo.html. Acesso em: [dia mês ano].
+FREITAS, Itamar. **Entre o parecer e o manuscrito**: uma skill de apoio à correção de teses. Nota de método (relato de experiência). São Cristóvão: Universidade Federal de Sergipe; IAEduca, 11 dez. 2026. Revisto em 12 dez. 2026. Disponível em: https://iaeduca.online/correcao/metodo.html. Acesso em: [dia mês ano].
 
 Autor: Itamar Freitas, Universidade Federal de Sergipe · ORCID [0000-0002-0605-7214](https://orcid.org/0000-0002-0605-7214) · Licença CC BY 4.0

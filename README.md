@@ -2,7 +2,7 @@
 
 Skill para modelos de linguagem que examina os pareceres e a arguição de uma banca de qualificação ou defesa e orienta a correção da tese, dissertação, monografia ou projeto a partir deles.
 
-**Autoria:** Itamar Freitas (Universidade Federal de Sergipe, ORCID [0000-0002-0605-7214](https://orcid.org/0000-0002-0605-7214)). Criada em dezembro de 2026; esta versão é de 11/12/2026.
+**Autoria:** Itamar Freitas (Universidade Federal de Sergipe, ORCID [0000-0002-0605-7214](https://orcid.org/0000-0002-0605-7214)). Versão 0.2, de 17/12/2026. Consulte o [histórico de versões](CHANGELOG.md).
 **Licença:** [CC BY 4.0](LICENSE). Pode usar, copiar e adaptar, inclusive para outros fins, desde que cite o autor, indique a licença e diga o que foi alterado.
 
 ## O que a skill faz
@@ -18,7 +18,7 @@ Ela se apoia em quatro regras:
 
 As críticas são classificadas em seis níveis (epistemológico: problema e argumento; epistemológico: teoria e conceitos; metodológico: método e fontes; valorativo e ideológico; exposição; estilo e revisão), e a skill traz caminhos para lidar com a falta de critério comum entre os membros da banca: examinadores detalhistas e sintéticos, perguntas em vez de afirmações, desejos e condições que não são obrigação, ironia e metáfora.
 
-A saída é um quadro hierarquizado em que cada decisão (acatar, acatar em parte, rejeitar, suspender) traz quem disse, onde, a passagem do manuscrito e um termo para buscar no PDF, seguido de um plano de correção e da lista do que cabe ao orientador decidir.
+O relatório formal reúne introdução, descrição analítica em quadro, classificação pela modalidade, plano de correção e conclusão. O plano distingue mudanças macroestruturais e microestruturais e indica as decisões que cabem à orientação e ao autor.
 
 O texto completo está em [`bh-correcao-pos-defesa/SKILL.md`](bh-correcao-pos-defesa/SKILL.md).
 
@@ -35,7 +35,9 @@ Em qualquer caso, envie:
 
 **Confira sempre as páginas citadas no PDF.** A skill indica onde conferir justamente para que o orientando e o orientador verifiquem cada decisão. Ela não substitui essa conferência.
 
-## Resultados dos testes
+## Resultados dos testes da versão 0.1
+
+Os resultados abaixo dizem respeito à versão enxuta original (v2 interna). A versão 0.2 (v4 interna) mudou as regras de hierarquização e a apresentação do relatório. Seu desempenho ainda precisa ser avaliado separadamente.
 
 Os testes usaram uma qualificação de doutorado real (manuscrito e transcrição da arguição), com os nomes trocados por pseudônimos. Cada resposta foi avaliada às cegas por dois julgadores, em seis critérios de 0 a 4 (total de 24 pontos), comparando a skill com um pedido simples ("Avalie os pareceres da banca e diga o que devo mudar no manuscrito").
 
@@ -56,11 +58,17 @@ O percurso de construção, os testes, o tempo e o custo estão narrados na nota
 
 ## Como citar
 
-FREITAS, Itamar. *BH.Correção pós-defesa*: skill para examinar pareceres de banca e orientar a correção de teses, dissertações e monografias. Versão 0.1. Universidade Federal de Sergipe, 11 dez. 2026. Licença CC BY 4.0. Disponível em: https://github.com/itamarfreitasufs-arch/bh-correcao-pos-defesa.
+Cite a versão que utilizou. O [CITATION.cff](CITATION.cff) identifica a versão 0.2.
 
-Quando o DOI do Zenodo for gerado, ele entra aqui e passa a ser a forma preferida de citar.
+**Versão 0.2**
 
-O arquivo [`CITATION.cff`](CITATION.cff) traz os mesmos dados; no GitHub, o botão "Cite this repository" gera a referência em APA e BibTeX.
+FREITAS, Itamar. *BH.Correção pós-defesa: skill para examinar pareceres de banca e orientar a correção de teses, dissertações e monografias*. Versão 0.2. [Software]. GitHub, 17 dez. 2026. [Código da versão 0.2](https://github.com/itamarfreitasufs-arch/bh-correcao-pos-defesa/tree/v0.2-2026-12-17).
+
+**Versão 0.1**
+
+FREITAS, Itamar. *BH.Correção pós-defesa: skill para examinar pareceres de banca e orientar a correção de teses, dissertações e monografias*. Versão 0.1. [Software]. Zenodo, 11 dez. 2026. DOI: [10.5281/zenodo.25078087](https://doi.org/10.5281/zenodo.25078087).
+
+Para consultar o instrumento associado aos testes originais, use a [versão preservada no Zenodo](https://doi.org/10.5281/zenodo.25078087).
 
 ## Aviso
 
