@@ -10,6 +10,12 @@ authors:
 version: "0.1"
 date-released: 2026-12-11
 license: CC-BY-4.0
+doi: "10.5281/zenodo.25078087"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25078087"
+    description: "Versão 0.1 depositada no Zenodo"
+url: "https://iaeduca.online/correcao/"
 repository-code: "https://github.com/itamarfreitasufs-arch/bh-correcao-pos-defesa"
 keywords:
   - banca de doutorado
